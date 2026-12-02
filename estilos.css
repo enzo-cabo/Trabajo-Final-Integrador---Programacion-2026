@@ -1,11 +1,18 @@
+body{
+    background-color: darkgreen;
+}
+button{
+    background-color: rgb(255, 208, 0);
+}
+
 .tabla {
     display: grid;
     grid-template-columns: repeat (8, 100px);
     grid-template-rows: repeat (5, 100px);
     gap: 1px;
-    background-color: blue;
+    background-color: rgb(255, 30, 0);
     padding: 20px;
-    border: 4px solid blanchedalmond;
+    border: 4px solid rgb(17, 0, 0);
     border-radius: 12px;
     box-shadow: 0 10px 25x rgba(0, 0, 0, 0.2);
     width: 520px;
@@ -14,7 +21,7 @@
 }
 
 .casilla {
-    border: 2px solid green;
+    border: 2px solid rgb(128, 0, 0);
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -33,7 +40,7 @@
 
     transform: scale (1.05);
     cursor: pointer;
-    background-color: blueviolet;
+    background-color: rgb(171, 226, 43);
 
 }
 #num-0 {
